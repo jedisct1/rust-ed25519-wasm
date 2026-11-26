@@ -5,7 +5,6 @@ edition = "2021"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "Ed25519 digital signatures for WebAssembly: key generation, signing, and verification backed by lib25519"
 license = "MIT"
-homepage = "https://github.com/jedisct1/rust-ed25519-wasm"
 repository = "https://github.com/jedisct1/rust-ed25519-wasm"
 readme = "README.md"
 categories = ["cryptography", "wasm"]
